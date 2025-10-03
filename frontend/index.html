@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="PT br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet shop /Amigo fiel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <h1>Amigo Fiel</h1>
+    </header>
+
+    <h2>🐾 Cadastre-se e traga seu amigo de 4 patas! 🐶🐱</h2>
+
+<form id="cadastroForm">
+  <h3>👤 Dados do dono</h3>
+
+  <label for="nome">Nome:</label>
+  <input id="nome" type="text" placeholder="Digite seu nome" required>
+
+  <label for="email">Email:</label>
+  <input id="email" type="email" placeholder="Digite seu email" required>
+  
+  <label for="cpf">CPF:</label>
+  <input id="cpf" type="text" placeholder="000.000.000-00" maxlength="14" required>
+
+  <label for="telefone">Telefone:</label>
+  <input id="telefone" type="tel" placeholder="Informe seu telefone" required>
+  
+  <label for="endereco">Endereço:</label>
+  <input id="endereco" type="text" placeholder="Informe seu endereço" required>
+
+  <h3>🐕 Dados do pet</h3>
+
+  <label for="pet_nome">Nome do Pet:</label>
+  <input id="pet_nome" type="text" placeholder="Informe o nome do seu pet" required>
+
+  <label for="especie">Espécie:</label>
+  <select id="especie" name="especie" required>
+    <option value="" selected disabled>Selecione</option>
+    <option value="Cão">Cão</option>
+    <option value="Gato">Gato</option>
+    <option value="Pássaro">Pássaro</option>
+    <option value="Outro">Outro</option>
+  </select>
+
+  <label for="raca">Raça:</label>
+  <input id="raca" type="text" placeholder="Informe a raça do seu pet">
+
+  <label for="data">Data de nascimento:</label>
+  <input id="data" type="date" required>
+
+  <label for="descricao">Observações:</label>
+  <textarea id="descricao" placeholder="Digite observações sobre o pet"></textarea>
+
+  <button type="submit">🐾 Cadastrar</button>
+</form>
+
+    <script src="./js/logica.js"></script>
+</body>
+</html>

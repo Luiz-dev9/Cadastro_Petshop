@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #FFFFFF;
+    color: #333333;
+}
+
+header{
+    background-image: url('./img/Gemini_Generated_Image_68exyu68exyu68ex.png');
+    padding: 14px;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+h2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+form {
+  border: 2px solid #333;
+  width: 500px;
+  padding: 30px;
+  margin: 20px auto; 
+  text-align: left;  
+  border-radius: 12px;
+  background: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px; 
+  font-weight: bold;
+  color: #333;
+}
+
+input {
+  width: 100%; 
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-sizing: border-box; 
+}
+
+input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+textarea{
+padding: 30px;
+width: 100%;
+height: 150px;
+margin: 10px;
+}
+
+button{
+    background-color: #4CAF50;
+    padding: 10px;
+    font-size: 17px;
+    border-radius: 6px;
+    margin-right: 50px;
+    width: 100%;
+    transition: all 1.1s;
+}
+
+button:hover{
+    background-color: #03c609;
+    color: #f9f9f9;
+}
+
+select{
+    padding: 5px;
+    border-radius: 5px;
+}
